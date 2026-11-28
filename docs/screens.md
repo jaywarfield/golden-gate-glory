@@ -1,27 +1,32 @@
 # **Mission Veteran AI** *by G3*
 
+#### UI Example
+
+| ![screeninput](images/mission-veteran-ai-screeninput.png) |
+| :---: |
+
 #### UI Screens
 
-##### Input Screens
-
-| ![inputstep1-2](images/missionveteraninputstep1-2.png) |
+| ![screen1](images/mission-veteran-ai-screen1.png) |
 | :---: |
 
-| ![inputstep3](images/missionveteraninputstep3.png) |
+| ![screen2](images/mission-veteran-ai-screen2.png) |
 | :---: |
 
-| ![inputstep4-7](images/missionveteraninputstep4-7.png) |
+| ![screen3](images/mission-veteran-ai-screen3.png) |
 | :---: |
 
-##### Output Screens
+| ![screen4](images/mission-veteran-ai-screen4.png) |
+| :---: |
 
-##### Example Resume
+| ![screen5](images/mission-veteran-ai-screen5.png) |
+| :---: |
 
-[ExampleResume](images/source/mission-veteran-ai-resume-army25b.docx)
+| ![screen6](images/mission-veteran-ai-screen6.png) |
+| :---: |
 
-##### Example Job
-
-[ExampleJob](images/source/mission-veteran-ai-job-army25b.docx)
+| ![screen7](images/mission-veteran-ai-screen7.png) |
+| :---: |
 
 ---
 
