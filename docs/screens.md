@@ -1,6 +1,6 @@
 # **Mission Veteran AI** *by G3*
 
-#### UI Example
+#### Input Examples
 
 <img src="images/missionveteranscreeninput.png" alt="Screen Input" width="100%">
 
