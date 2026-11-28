@@ -17,11 +17,11 @@
 
 ##### Example Resume
 
-![ExampleResume](images/source/mission-veteran-ai-resume-army25b.docx) |
+[ExampleResume](images/source/mission-veteran-ai-resume-army25b.docx)
 
 ##### Example Job
 
-![ExampleJob](images/source/mission-veteran-ai-job-army25b.docx) |
+[ExampleJob](images/source/mission-veteran-ai-job-army25b.docx)
 
 ---
 
