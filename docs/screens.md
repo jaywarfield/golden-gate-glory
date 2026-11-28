@@ -2,17 +2,23 @@
 
 #### UI Example
 
-<img src="images/missionveteranscreeninput.png" alt="Screen Input" width="100i%
+<img src="images/missionveteranscreeninput.png" alt="Screen Input" width="100%">
 
 #### UI Screens
 
-<img src="images/missionveteranscreen1.png" alt="Screen 1" width="100%>
-<img src="images/missionveteranscreen2.png" alt="Screen 1" width="100%>
-<img src="images/missionveteranscreen3.png" alt="Screen 1" width="100%>
-<img src="images/missionveteranscreen4.png" alt="Screen 1" width="100%>
-<img src="images/missionveteranscreen5.png" alt="Screen 1" width="100%>
-<img src="images/missionveteranscreen6.png" alt="Screen 1" width="180%>
-<img src="images/missionveteranscreen7.png" alt="Screen 1" width="100%>
+<img src="images/missionveteranscreen1.png" alt="Screen 1" width="100%">
+
+<img src="images/missionveteranscreen2.png" alt="Screen 1" width="100%">
+
+<img src="images/missionveteranscreen3.png" alt="Screen 1" width="100%">
+
+<img src="images/missionveteranscreen4.png" alt="Screen 1" width="100%">
+
+<img src="images/missionveteranscreen5.png" alt="Screen 1" width="100%">
+
+<img src="images/missionveteranscreen6.png" alt="Screen 1" width="100%">
+
+<img src="images/missionveteranscreen7.png" alt="Screen 1" width="100%">
 
 ---
 
