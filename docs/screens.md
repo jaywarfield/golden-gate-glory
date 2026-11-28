@@ -2,36 +2,17 @@
 
 #### UI Example
 
-<!--
-| ![screeninput](images/mission-veteran-ai-screeninput.png) |
-| :---: |
--->
-<img src="images/mission-veteran-ai-screeninput.png" alt="Screen Input" width="1000">
+<img src="images/missionveteranscreeninput.png" alt="Screen Input" width="1000">
 
 #### UI Screens
 
-<img src="images/mission-veteran-ai-screen1.png" alt="Screen 1" width="1000">
-
-| ![screen1](images/mission-veteran-ai-screen1.png) |
-| :---: |
-
-| ![screen2](images/mission-veteran-ai-screen2.png) |
-| :---: |
-
-| ![screen3](images/mission-veteran-ai-screen3.png) |
-| :---: |
-
-| ![screen4](images/mission-veteran-ai-screen4.png) |
-| :---: |
-
-| ![screen5](images/mission-veteran-ai-screen5.png) |
-| :---: |
-
-| ![screen6](images/mission-veteran-ai-screen6.png) |
-| :---: |
-
-| ![screen7](images/mission-veteran-ai-screen7.png) |
-| :---: |
+<img src="images/missionveteranscreen1.png" alt="Screen 1" width="1000">
+<img src="images/missionveteranscreen2.png" alt="Screen 1" width="1000">
+<img src="images/missionveteranscreen3.png" alt="Screen 1" width="1000">
+<img src="images/missionveteranscreen4.png" alt="Screen 1" width="1000">
+<img src="images/missionveteranscreen5.png" alt="Screen 1" width="1000">
+<img src="images/missionveteranscreen6.png" alt="Screen 1" width="1000">
+<img src="images/missionveteranscreen7.png" alt="Screen 1" width="1000">
 
 ---
 
