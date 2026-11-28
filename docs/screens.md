@@ -6,9 +6,11 @@
 | ![screeninput](images/mission-veteran-ai-screeninput.png) |
 | :---: |
 -->
-<img src="images/mission-veteran-ai-screeninput.png" alt="Screen Input" width="800">
+<img src="images/mission-veteran-ai-screeninput.png" alt="Screen Input" width="1000">
 
 #### UI Screens
+
+<img src="images/mission-veteran-ai-screen1.png" alt="Screen 1" width="1000">
 
 | ![screen1](images/mission-veteran-ai-screen1.png) |
 | :---: |
