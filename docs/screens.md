@@ -2,8 +2,11 @@
 
 #### UI Example
 
+<!--
 | ![screeninput](images/mission-veteran-ai-screeninput.png) |
 | :---: |
+-->
+<img src="images/mission-veteran-ai-screeninput.pngR" alt="Screen Input" width="800">
 
 #### UI Screens
 
