@@ -1,4 +1,5 @@
 # **Mission Veteran AI** *by G3*
+## Rated #1 Goverment & Public Service
 
 <div align="center">
   <sub><em>SCAN FOR VIDEO</em></sub>
@@ -12,12 +13,6 @@
 
 <p align="center">
   <img src="docs/images/missionveteranlogo1.png" alt="Logo Image" width="400"/>
-</p>
-
-<p align="center">
-
-***Rated #1 Goverment & Public Service***
-
 </p>
 
 <p>
