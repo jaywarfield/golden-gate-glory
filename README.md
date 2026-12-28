@@ -12,8 +12,11 @@
 
 <p align="center">
   <img src="docs/images/missionveteranlogo1.png" alt="Logo Image" width="400"/>
+</p>
 
-  ***Rated #1 Goverment & Public Service***
+<p align="center">
+
+***Rated #1 Goverment & Public Service***
 
 </p>
 
