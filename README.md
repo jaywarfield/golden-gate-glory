@@ -14,6 +14,10 @@
   <img src="docs/images/missionveteranlogo1.png" alt="Logo Image" width="400"/>
 </p>
 
+<p align="center">
+#1 Goverment & Public Service
+</p>
+
 <p>
 Mission Veteran AI (by Golden Gate Glory or G3) is an AI-powered career chatbot, made with IBM Bob, for veterans and transitioning service members with military computer and IT experience.  Veterans describe responsibilities and achievements, the chatbot then identifies transferable skills in computer systems, IT support, data analysis, and cybersecurity, and drafts civilian-ready résumé accomplishments, preserving measurable results and allowing veterans to market their technical experience and improve opportunities to obtain civilian jobs.
 </p>
@@ -33,11 +37,11 @@ Mission Veteran AI (by Golden Gate Glory or G3) is an AI-powered career chatbot,
 | Index | Product | Description | 
 | :---: | :---:   | :---:       |
 | 1 | [IBM Bob](docs/ibmbob.md) | Development assistant throughout. |
-| 2 | [UI Screens](docs/screens.md) | Screen captures of UI screens. |
-| 3 | [watsonx Orchestrate](docs/watsonxorchestrate.md) | Coordinator agent, four subagents, four toolkits. | 
-| 4 | [watsonx.governance](docs/watsonxgovernance.md) | Monitoring, Drift Detection, Content Safety, Explainability, Audit Trail. |
-| 5 | [watsonx.ai](docs/watsonxai.md) | Model host and REST inference API. |
-| 6 | [Granite & RAG](docs/granite.md) | Granite model  and RAG  sources including SkillsBuild. |
+| 2 | [watsonx Orchestrate](docs/watsonxorchestrate.md) | Coordinator agent, four subagents, four toolkits. | 
+| 3 | [watsonx.governance](docs/watsonxgovernance.md) | Monitoring, Drift Detection, Content Safety, Explainability, Audit Trail. |
+| 4 | [watsonx.ai](docs/watsonxai.md) | Model host and REST inference API. |
+| 5 | [Granite & RAG](docs/granite.md) | Granite model  and RAG  sources including SkillsBuild. |
+| 6 | [UI Screens](docs/screens.md) | Screen captures of UI screens. |
 | 7 | [Terraform](docs/terraform.md) | Deployment via Terraform. |
 | 8 | [Notebooks](docs/notebooks.md) | Seven Jupyter notebooks for standalone step testing. |
 | 9 | [Diagrams](docs/diagrams.md) | Full architecture and dual environments. |
