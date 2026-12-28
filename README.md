@@ -1,5 +1,10 @@
 # **Mission Veteran AI** *by G3*
+
+<div align="center">
+
 ***Rated #1 Government & Public Service***
+
+</div>
 
 <div align="center">
   <sub><em>SCAN FOR VIDEO</em></sub>
